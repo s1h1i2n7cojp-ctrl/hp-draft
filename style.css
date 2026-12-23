@@ -68,7 +68,9 @@ h1, h2, h3 { font-family: "Zen Maru Gothic", sans-serif; line-height: 1.4; margi
 .receipt__rows dt { color: var(--muted); }
 .receipt__rows dd { margin: 0; }
 .receipt__usual { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; }
-.receipt__usual s { font-size: 1.4rem; color: var(--muted); text-decoration-color: var(--pink-deep); text-decoration-thickness: 3px; }
+.receipt__usual { gap: 8px; }
+.receipt__usual span { white-space: nowrap; }
+.receipt__usual s { white-space: nowrap; font-size: clamp(1.1rem, 4.6vw, 1.4rem); color: var(--muted); text-decoration-color: var(--pink-deep); text-decoration-thickness: 3px; }
 .receipt__ours { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; padding: 10px 14px; background: var(--mint); border-radius: var(--radius-s); }
 .receipt__ours span { font-weight: 700; color: var(--teal-deep); }
 .receipt__ours strong { font-family: "Zen Maru Gothic", sans-serif; font-weight: 900; font-size: 4.6rem; line-height: 1; color: var(--pink-deep); }
